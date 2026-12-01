@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CASASO // 004 — Technical Streetwear &amp; Express Storefront</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="spec-off">
+  <!-- Blueprint Background Grid Overlay (revealed in Spec Mode) -->
+  <div class="blueprint-grid" aria-hidden="true"></div>
+
+  <!-- Top Utility & Direct Contact Bar -->
+  <div class="telemetry-bar">
+    <div class="telemetry-inner">
+      <div class="telemetry-left">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>CASASO // 004 — EXPRESS STOREFRONT</span>
+        <span class="divider hide-sm">|</span>
+        <span class="hide-sm">FREE EXPRESS DELIVERY &gt; $350</span>
+      </div>
+      <div class="telemetry-right">
+        <span>CONTACT: <strong>abinandgkrishna</strong></span>
+        <span class="divider">|</span>
+        <a href="tel:859037257" class="telemetry-link">TEL: 859037257</a>
+        <span class="divider hide-sm">|</span>
+        <span id="live-clock" class="hide-sm">UTC 00:00:00</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header with Flipkart-Style Instant Search -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark" aria-label="CASASO Home">
+        <span class="brand-box">CSO//04</span>
+        <span class="brand-name">CASASO</span>
+      </a>
+
+      <!-- Instant Search Bar -->
+      <form id="header-search-form" class="header-search" role="search">
+        <input
+          id="header-search-input"
+          type="search"
+          placeholder="Search jackets, cargo pants, hoodies, vests, or SKU..."
+          aria-label="Search clothing catalog"
+        />
+        <button type="submit" class="header-search-btn" aria-label="Search">
+          SEARCH
+        </button>
+      </form>
+
+      <div class="header-actions">
+        <button
+          id="spec-toggle-btn"
+          class="btn-spec hide-md"
+          type="button"
+          aria-pressed="false"
+          title="Toggle Garment Engineering & Seam Overlay"
+        >
+          <span class="spec-indicator"></span>
+          <span>SPEC</span>
+          <span id="spec-state-label" class="mono-tag">OFF</span>
+        </button>
+
+        <button id="wishlist-filter-btn" class="btn-wishlist" type="button" aria-pressed="false" title="Show Saved Wishlist Items">
+          <span>&#9829; SAVED</span>
+          <span id="wishlist-count-badge" class="mono-tag">0</span>
+        </button>
+
+        <button id="cart-open-btn" class="btn-bag" type="button" aria-label="Open Shopping Bag">
+          <span>CART</span>
+          <span id="cart-count-badge" class="bag-count">00</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Flipkart-Style Visual Category Strip (Immediate Above-the-Fold Access) -->
+    <section class="category-strip-wrap" aria-label="Quick Category Access">
+      <div class="category-strip">
+        <button class="cat-tile active" data-quick-cat="all" type="button">
+          <img src="assets/hero-shell.jpg" alt="All Collections" />
+          <span>ALL DROPS</span>
+        </button>
+        <button class="cat-tile" data-quick-cat="outerwear" type="button">
+          <img src="assets/jacket-01.jpg" alt="Outerwear Jackets" />
+          <span>OUTERWEAR</span>
+        </button>
+        <button class="cat-tile" data-quick-cat="trousers" type="button">
+          <img src="assets/pants-01.jpg" alt="Cargo Trousers" />
+          <span>CARGO PANTS</span>
+        </button>
+        <button class="cat-tile" data-quick-cat="knit" type="button">
+          <img src="assets/hoodie-01.jpg" alt="Heavyweight Hoodies" />
+          <span>HOODIES</span>
+        </button>
+        <button class="cat-tile" data-quick-cat="carry" type="button">
+          <img src="assets/vest-01.jpg" alt="Vests and Slings" />
+          <span>VESTS &amp; BAGS</span>
+        </button>
+        <a class="cat-tile" href="#lookbook">
+          <img src="assets/lookbook-wide.jpg" alt="Lookbook 004" />
+          <span>LOOKBOOK</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Opening Showcase: Bright Interactive Carousel + Flash Picks -->
+    <section class="opening-showcase">
+      <div class="opening-grid">
+        <!-- Left: Interactive 3-Slide Picture Carousel -->
+        <div class="hero-carousel" aria-label="Featured Drop Carousel">
+          <div class="carousel-slides" id="carousel-slides">
+            <article class="carousel-slide active">
+              <img
+                src="assets/hero-shell.jpg"
+                alt="Model wearing CASASO Apex 3L Storm Shell Jacket"
+              />
+              <div class="slide-overlay">
+                <div class="slide-badge-row">
+                  <span class="tag-volt">DROP 004 // NEW ARRIVAL</span>
+                  <span class="discount-pill">UP TO 20% OFF</span>
+                </div>
+                <h1 class="slide-title">ENGINEERED DRAPE.<br />ZERO NOISE.</h1>
+                <p class="slide-sub">
+                  Waterproof 3-layer storm shells, articulated cargos &amp; 580GSM raw loopback knits.
+                </p>
+                <div class="slide-cta-row">
+                  <a href="#catalog" class="btn-primary">SHOP COLLECTION &rarr;</a>
+                  <button type="button" class="btn-ghost-light" data-action="open-modal" data-id="tns-01">
+                    INSPECT JACKET
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="carousel-slide">
+              <img
+                src="assets/lookbook-wide.jpg"
+                alt="CASASO Kinetic Monolith Duo Campaign Lookbook"
+              />
+              <div class="slide-overlay">
+                <div class="slide-badge-row">
+                  <span class="tag-volt">CAMPAIGN // 004</span>
+                  <span class="discount-pill">FREE EXPRESS SHIPPING</span>
+                </div>
+                <h2 class="slide-title">KINETIC MONOLITH<br />LOOKBOOK.</h2>
+                <p class="slide-sub">
+                  Full layered outfits built for weather protection and modular urban carry.
+                </p>
+                <div class="slide-cta-row">
+                  <a href="#lookbook" class="btn-primary">EXPLORE LOOKBOOK &rarr;</a>
+                  <button type="button" class="btn-ghost-light" id="carousel-spec-btn">
+                    X-RAY SPECS
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="carousel-slide">
+              <img
+                src="assets/vest-01.jpg"
+                alt="CASASO Modular Dyneema Utility Vest and Sling"
+              />
+              <div class="slide-overlay">
+                <div class="slide-badge-row">
+                  <span class="tag-volt">MODULAR RIGS</span>
+                  <span class="discount-pill">INSTANT DISPATCH</span>
+                </div>
+                <h2 class="slide-title">DYNEEMA® CARRY<br />SYSTEMS.</h2>
+                <p class="slide-sub">
+                  Crinkled ballistic nylon vests and Fidlock® magnetic slings ready to ship today.
+                </p>
+                <div class="slide-cta-row">
+                  <button type="button" class="btn-primary" data-jump-cat="carry">
+                    SHOP VESTS &amp; BAGS &rarr;
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Carousel Controls -->
+          <button id="carousel-prev" class="carousel-arrow carousel-prev" type="button" aria-label="Previous Slide">
+            &#10094;
+          </button>
+          <button id="carousel-next" class="carousel-arrow carousel-next" type="button" aria-label="Next Slide">
+            &#10095;
+          </button>
+
+          <div class="carousel-dots" id="carousel-dots" aria-label="Slide indicators">
+            <button class="dot active" data-slide="0" type="button" aria-label="Slide 1"></button>
+            <button class="dot" data-slide="1" type="button" aria-label="Slide 2"></button>
+            <button class="dot" data-slide="2" type="button" aria-label="Slide 3"></button>
+          </div>
+        </div>
+
+        <!-- Right: Flipkart-Style Instant Quick-Access Picks -->
+        <aside class="flash-picks-panel" aria-label="Trending Quick Picks">
+          <div class="flash-header">
+            <span class="mono-kicker">INSTANT ACCESS // TOP RATED</span>
+            <span class="badge-live">IN STOCK</span>
+          </div>
+
+          <div class="flash-card">
+            <img src="assets/jacket-01.jpg" alt="Apex 3L Storm Shell" />
+            <div class="flash-info">
+              <span class="flash-rating">4.9 &#9733; (142)</span>
+              <h3>APEX 3L STORM SHELL</h3>
+              <div class="flash-price-row">
+                <strong>$480</strong>
+                <span class="mrp">$600</span>
+                <span class="off-text">20% OFF</span>
+              </div>
+              <div class="flash-btns">
+                <button type="button" class="btn-mini-buy" data-flash-buy="tns-01">BUY NOW</button>
+                <button type="button" class="btn-mini-view" data-action="open-modal" data-id="tns-01">VIEW</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flash-card">
+            <img src="assets/pants-01.jpg" alt="Kinetic Pleat Cargo" />
+            <div class="flash-info">
+              <span class="flash-rating">4.8 &#9733; (98)</span>
+              <h3>KINETIC PLEAT CARGO</h3>
+              <div class="flash-price-row">
+                <strong>$340</strong>
+                <span class="mrp">$410</span>
+                <span class="off-text">17% OFF</span>
+              </div>
+              <div class="flash-btns">
+                <button type="button" class="btn-mini-buy" data-flash-buy="tns-02">BUY NOW</button>
+                <button type="button" class="btn-mini-view" data-action="open-modal" data-id="tns-02">VIEW</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flash-card">
+            <img src="assets/hoodie-01.jpg" alt="Monolith 580GSM Hoodie" />
+            <div class="flash-info">
+              <span class="flash-rating">4.9 &#9733; (215)</span>
+              <h3>MONOLITH 580GSM HOODIE</h3>
+              <div class="flash-price-row">
+                <strong>$260</strong>
+                <span class="mrp">$320</span>
+                <span class="off-text">19% OFF</span>
+              </div>
+              <div class="flash-btns">
+                <button type="button" class="btn-mini-buy" data-flash-buy="tns-03">BUY NOW</button>
+                <button type="button" class="btn-mini-view" data-action="open-modal" data-id="tns-03">VIEW</button>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Infinite Kinetic Marquee -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>CASASO // 004</span>
+        <span class="volt-sep">&#9632;</span>
+        <span>28,000MM HYDROSTATIC SHELL</span>
+        <span class="volt-sep">&#9632;</span>
+        <span>1-CLICK BUY NOW &amp; EXPRESS COURIER</span>
+        <span class="volt-sep">&#9632;</span>
+        <span>580GSM RAW LOOPBACK</span>
+        <span class="volt-sep">&#9632;</span>
+        <span>USE CODE CASASO10 FOR 10% OFF</span>
+        <span class="volt-sep">&#9632;</span>
+        <span>CASASO // 004</span>
+        <span class="volt-sep">&#9632;</span>
+        <span>28,000MM HYDROSTATIC SHELL</span>
+        <span class="volt-sep">&#9632;</span>
+        <span>1-CLICK BUY NOW &amp; EXPRESS COURIER</span>
+        <span class="volt-sep">&#9632;</span>
+        <span>580GSM RAW LOOPBACK</span>
+        <span class="volt-sep">&#9632;</span>
+        <span>USE CODE CASASO10 FOR 10% OFF</span>
+      </div>
+    </div>
+
+    <!-- Interactive Product Catalog -->
+    <section id="catalog" class="section-block">
+      <div class="section-header-grid">
+        <div class="section-title-cell">
+          <span class="mono-kicker">[01] // EASY ACCESS SHOPPING</span>
+          <h2 class="section-title">ARCHIVE 004 CATALOG</h2>
+        </div>
+        <div class="section-desc-cell">
+          <p>
+            Browse by category, filter by size, heart your favorites, or click <strong>BUY NOW</strong> for instant checkout. Toggle <strong>SPEC</strong> in the header for textile telemetry.
+          </p>
+        </div>
+      </div>
+
+      <!-- Filter & Control Toolbar -->
+      <div class="catalog-toolbar">
+        <div class="filter-group" role="tablist" aria-label="Category Filter">
+          <button class="filter-chip active" data-category="all" type="button">ALL (06)</button>
+          <button class="filter-chip" data-category="outerwear" type="button">OUTERWEAR</button>
+          <button class="filter-chip" data-category="trousers" type="button">CARGO PANTS</button>
+          <button class="filter-chip" data-category="knit" type="button">HOODIES</button>
+          <button class="filter-chip" data-category="carry" type="button">VESTS &amp; BAGS</button>
+        </div>
+
+        <div class="toolbar-right">
+          <div class="size-filter-group" aria-label="Size Availability Filter">
+            <span class="mono-label">SIZE:</span>
+            <button class="size-chip active" data-size="all" type="button">ALL</button>
+            <button class="size-chip" data-size="S" type="button">S</button>
+            <button class="size-chip" data-size="M" type="button">M</button>
+            <button class="size-chip" data-size="L" type="button">L</button>
+            <button class="size-chip" data-size="XL" type="button">XL</button>
+          </div>
+
+          <div class="search-sort-wrap">
+            <input
+              id="catalog-search"
+              type="search"
+              class="search-input"
+              placeholder="FILTER BY NAME / FABRIC..."
+              aria-label="Filter garments by name, SKU, or fabric"
+            />
+            <select id="catalog-sort" class="sort-select" aria-label="Sort products">
+              <option value="featured">SORT: FEATURED</option>
+              <option value="price-asc">PRICE: LOW &rarr; HIGH</option>
+              <option value="price-desc">PRICE: HIGH &rarr; LOW</option>
+              <option value="rating-desc">TOP RATED</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results Telemetry Strip -->
+      <div class="results-bar">
+        <span id="results-count" class="mono-muted">DISPLAYING 06 / 06 SPECIMENS</span>
+        <button id="reset-filters-btn" class="text-link hidden" type="button">RESET FILTERS [X]</button>
+      </div>
+
+      <!-- Exposed-Grid Product Matrix -->
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Interactive Lookbook Canvas -->
+    <section id="lookbook" class="section-block">
+      <div class="section-header-grid">
+        <div class="section-title-cell">
+          <span class="mono-kicker">[02] // EDITORIAL SYSTEM</span>
+          <h2 class="section-title">KINETIC MONOLITH LOOKBOOK</h2>
+        </div>
+        <div class="section-desc-cell">
+          <p>
+            Click the numbered coordinate nodes directly on the campaign plate below to inspect each garment and add it directly to your cart.
+          </p>
+        </div>
+      </div>
+
+      <div class="lookbook-stage">
+        <div class="lookbook-image-wrap">
+          <img
+            src="assets/lookbook-wide.jpg"
+            alt="Two models in CASASO brutalist technical outerwear inside a concrete gallery"
+            class="lookbook-img"
+          />
+
+          <button
+            class="hotspot-pin active"
+            style="top: 34%; left: 36%;"
+            data-look-id="tns-01"
+            type="button"
+            aria-label="Inspect Storm Parka"
+          >
+            <span>01</span>
+          </button>
+          <button
+            class="hotspot-pin"
+            style="top: 62%; left: 39%;"
+            data-look-id="tns-02"
+            type="button"
+            aria-label="Inspect Articulated Cargo Trousers"
+          >
+            <span>02</span>
+          </button>
+          <button
+            class="hotspot-pin"
+            style="top: 41%; left: 61%;"
+            data-look-id="tns-04"
+            type="button"
+            aria-label="Inspect Modular Utility Rig"
+          >
+            <span>03</span>
+          </button>
+        </div>
+
+        <aside class="lookbook-inspector" id="lookbook-inspector">
+          <div class="inspector-top">
+            <span class="mono-kicker">SELECTED LOOK NODE</span>
+            <span id="look-sku" class="mono-tag">CSO-04-01</span>
+          </div>
+          <h3 id="look-title" class="inspector-title">APEX 3L STORM SHELL</h3>
+          <p id="look-desc" class="inspector-desc">
+            Ultrasonically seam-welded 3-layer storm parka with articulated 18-degree pre-bent sleeves and storm-hood tension lock.
+          </p>
+          <div class="inspector-metrics">
+            <div class="metric-row">
+              <span>MEMBRANE</span>
+              <span id="look-fabric">3L MICRO-POROUS NYLON</span>
+            </div>
+            <div class="metric-row">
+              <span>PROTECTION</span>
+              <span id="look-rating">28,000 MM HYDROSTATIC</span>
+            </div>
+            <div class="metric-row">
+              <span>MASS</span>
+              <span id="look-weight">490 G</span>
+            </div>
+          </div>
+          <div class="inspector-footer">
+            <span id="look-price" class="inspector-price">$480</span>
+            <button id="look-inspect-btn" class="btn-primary btn-sm" type="button">
+              INSPECT &amp; BUY
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Material Architecture Lab -->
+    <section id="materials" class="section-block">
+      <div class="section-header-grid">
+        <div class="section-title-cell">
+          <span class="mono-kicker">[03] // TEXTILE ARCHITECTURE</span>
+          <h2 class="section-title">MATERIAL BENCHMARKS</h2>
+        </div>
+        <div class="section-desc-cell">
+          <p>
+            Every CASASO textile undergoes hydrostatic pressure testing, Martindale abrasion cycles, and zero-fade pigment baths before pattern cutting.
+          </p>
+        </div>
+      </div>
+
+      <div class="materials-grid">
+        <article class="material-card">
+          <div class="material-head">
+            <span class="mono-tag">MAT // 01</span>
+            <span class="material-code">SHELL-3L</span>
+          </div>
+          <h3>3-LAYER HYDRO-MEMBRANE</h3>
+          <p>
+            Matte high-tenacity nylon face laminated to a breathable ePTFE-free microporous membrane with 14mm ultrasonic seam tape.
+          </p>
+          <div class="spec-bars">
+            <div class="spec-bar-item">
+              <div class="spec-bar-label"><span>WATERPROOFNESS</span><span>28,000 MM</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width: 94%;"></div></div>
+            </div>
+            <div class="spec-bar-item">
+              <div class="spec-bar-label"><span>WIND RESISTANCE</span><span>99.8%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width: 98%;"></div></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="material-card">
+          <div class="material-head">
+            <span class="mono-tag">MAT // 02</span>
+            <span class="material-code">RIP-260</span>
+          </div>
+          <h3>CORDURA® ARTICULATED RIPSTOP</h3>
+          <p>
+            260GSM cross-hatch nylon-cotton blend engineered with mechanical 2-way stretch and C0 PFC-free water-repellent finish.
+          </p>
+          <div class="spec-bars">
+            <div class="spec-bar-item">
+              <div class="spec-bar-label"><span>ABRASION CYCLES</span><span>85,000+</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width: 90%;"></div></div>
+            </div>
+            <div class="spec-bar-item">
+              <div class="spec-bar-label"><span>TEAR TENSILE</span><span>HIGH-LOAD</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width: 88%;"></div></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="material-card">
+          <div class="material-head">
+            <span class="mono-tag">MAT // 03</span>
+            <span class="material-code">LOOP-580</span>
+          </div>
+          <h3>580GSM RAW LOOPBACK</h3>
+          <p>
+            Custom-milled heavyweight organic cotton fleece, garment-dyed in mineral charcoal and stitched with reverse exposed flatlock seams.
+          </p>
+          <div class="spec-bars">
+            <div class="spec-bar-item">
+              <div class="spec-bar-label"><span>DENSITY</span><span>580 GSM</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width: 95%;"></div></div>
+            </div>
+            <div class="spec-bar-item">
+              <div class="spec-bar-label"><span>THERMAL RETENTION</span><span>CLASS IV</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width: 84%;"></div></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Drop Telemetry & Dispatch Waitlist -->
+    <section id="dispatch" class="dispatch-section">
+      <div class="dispatch-grid">
+        <div class="dispatch-countdown-box">
+          <span class="mono-kicker">[04] // NEXT ARCHIVE RELEASE</span>
+          <h2 class="dispatch-title">BATCH 004 // PHASE II</h2>
+          <p class="dispatch-sub">
+            Private access codes are transmitted 24 hours before public deployment. Limited to 250 serialized units per silhouette.
+          </p>
+          <div class="countdown-clock" aria-label="Countdown to Batch 004 Phase II">
+            <div class="clock-unit">
+              <span id="cd-days" class="clock-num">04</span>
+              <span class="clock-label">DAYS</span>
+            </div>
+            <div class="clock-unit">
+              <span id="cd-hours" class="clock-num">11</span>
+              <span class="clock-label">HRS</span>
+            </div>
+            <div class="clock-unit">
+              <span id="cd-mins" class="clock-num">38</span>
+              <span class="clock-label">MIN</span>
+            </div>
+            <div class="clock-unit">
+              <span id="cd-secs" class="clock-num">52</span>
+              <span class="clock-label">SEC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dispatch-form-box">
+          <span class="mono-kicker">ENCRYPTED DISPATCH LIST</span>
+          <h3>REGISTER FOR PRIVATE DROP ACCESS</h3>
+          <form id="dispatch-form" class="dispatch-form">
+            <label for="dispatch-email" class="sr-only">Email Address</label>
+            <input
+              id="dispatch-email"
+              type="email"
+              required
+              placeholder="ENTER TERMINAL EMAIL // NAME@DOMAIN.COM"
+              class="dispatch-input"
+            />
+            <button type="submit" class="btn-primary">TRANSMIT &rarr;</button>
+          </form>
+          <p id="dispatch-feedback" class="dispatch-feedback" role="status"></p>
+          <div class="promo-hint">
+            <span class="mono-tag">ACTIVE CODE</span>
+            <span>Use <code>CASASO10</code> inside your cart for 10% archive privilege.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Brutalist Footer with Direct Founder Contact -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-col">
+        <span class="mono-kicker">FOUNDER &amp; DIRECT SUPPORT</span>
+        <p>NAME: <strong>abinandgkrishna</strong></p>
+        <a href="tel:859037257">PHONE: 859037257</a>
+        <a id="footer-gmail-link" href="mailto:abinandgkrishna@gmail.com">GMAIL: abinandgkrishna@gmail.com</a>
+      </div>
+      <div class="footer-col">
+        <span class="mono-kicker">QUICK NAVIGATION</span>
+        <a href="#catalog">SHOP CATALOG</a>
+        <a href="#lookbook">LOOKBOOK 004</a>
+        <a href="#materials">TEXTILE LAB</a>
+        <a href="#dispatch">DROP COUNTDOWN</a>
+      </div>
+      <div class="footer-col">
+        <span class="mono-kicker">ORDER ASSURANCE</span>
+        <p>EASY 14-DAY RETURNS &amp; SIZE EXCHANGE</p>
+        <p>FREE EXPRESS COURIER OVER $350</p>
+        <p>BERLIN // TOKYO // INDIA DISPATCH</p>
+      </div>
+    </div>
+    <div class="footer-wordmark" aria-hidden="true">CASASO//004</div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 CASASO BY abinandgkrishna. ALL RIGHTS RESERVED.</span>
+      <span>SYS.BUILD // PURE HTML + CSS + VANILLA JS</span>
+    </div>
+  </footer>
+
+  <!-- Quick-Inspect Technical Spec Modal -->
+  <div id="spec-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <button id="modal-close-btn" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      <div class="modal-layout">
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" />
+          <span id="modal-sku-badge" class="modal-sku-tag"></span>
+        </div>
+        <div class="modal-body">
+          <div class="modal-meta-top">
+            <span id="modal-category" class="mono-kicker">OUTERWEAR</span>
+            <span id="modal-price" class="modal-price">$480</span>
+          </div>
+          <h2 id="modal-title" class="modal-title">GARMENT TITLE</h2>
+          <p id="modal-desc" class="modal-desc"></p>
+
+          <div class="modal-specs-box">
+            <div class="spec-row"><span>FABRIC</span><strong id="modal-fabric"></strong></div>
+            <div class="spec-row"><span>MASS</span><strong id="modal-weight"></strong></div>
+            <div class="spec-row"><span>PROTECTION</span><strong id="modal-rating"></strong></div>
+            <div class="spec-row"><span>CONSTRUCTION</span><strong id="modal-seam"></strong></div>
+          </div>
+
+          <div class="modal-selectors">
+            <div>
+              <span class="mono-label">COLORWAY: <strong id="modal-color-name">OBSIDIAN</strong></span>
+              <div id="modal-colors" class="swatch-row"></div>
+            </div>
+            <div>
+              <span class="mono-label">SELECT SIZE:</span>
+              <div id="modal-sizes" class="modal-size-row"></div>
+            </div>
+          </div>
+
+          <button id="modal-add-btn" class="btn-primary btn-full" type="button">
+            ADD TO CART &amp; CHECKOUT
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Out Shopping Bag Drawer -->
+  <div id="cart-backdrop" class="drawer-backdrop hidden" hidden></div>
+  <aside id="cart-drawer" class="cart-drawer hidden" role="dialog" aria-modal="true" aria-label="Shopping Cart" hidden>
+    <div class="drawer-header">
+      <div>
+        <span class="mono-kicker">ORDER MANIFEST</span>
+        <h3>YOUR CART (<span id="drawer-count">00</span>)</h3>
+      </div>
+      <button id="cart-close-btn" class="modal-close" type="button" aria-label="Close Cart">&times;</button>
+    </div>
+
+    <div class="shipping-meter">
+      <div class="shipping-text">
+        <span id="shipping-status">ADD $350 FOR FREE EXPRESS COURIER</span>
+        <span id="shipping-pct" class="mono-tag">0%</span>
+      </div>
+      <div class="bar-track"><div id="shipping-bar" class="bar-fill" style="width: 0%;"></div></div>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="drawer-footer">
+      <form id="promo-form" class="promo-form">
+        <input
+          id="promo-input"
+          type="text"
+          placeholder="PROMO CODE (TRY: CASASO10)"
+          aria-label="Promo code"
+        />
+        <button type="submit">APPLY</button>
+      </form>
+      <p id="promo-msg" class="promo-msg"></p>
+
+      <div class="totals-box">
+        <div class="total-row">
+          <span>SUBTOTAL</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div id="discount-row" class="total-row discount-row hidden">
+          <span>PRIVILEGE (10%)</span>
+          <span id="cart-discount">-$0.00</span>
+        </div>
+        <div class="total-row">
+          <span>COURIER</span>
+          <span id="cart-shipping">$25.00</span>
+        </div>
+        <div class="total-row grand-total">
+          <span>ESTIMATED TOTAL</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+      </div>
+
+      <button id="checkout-btn" class="btn-primary btn-full" type="button">
+        PLACE ORDER MANIFEST &rarr;
+      </button>
+      <p id="checkout-toast" class="checkout-toast" role="status"></p>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
